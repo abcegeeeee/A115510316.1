@@ -1,0 +1,63 @@
+h1{
+                font-size: 50px;
+                color: blue(203,187,86, 0.84);
+                font-family: 標楷體;
+                text-align:center;
+            }
+            h2{
+                text-align: center;
+                
+                
+                
+            }
+            #b1{
+                color: aqua;
+                
+            }
+            #b2{
+                color: aqua;
+                
+                
+            }
+            footer{
+                color: aquamarine;
+                
+            }
+            th, td{
+                border: solid 2px brown;
+                padding: 10px;
+                
+            }
+            th{
+                background-color: blueviolet;
+                
+            }
+            table{
+                width: 50%;
+                
+                
+            }
+
+.nav12 ul li {
+        list-style-type: none;
+    display: inline;
+    margin: 15px 30px; 
+} 
+
+.nav12 ul {
+    background-color:greenyellow;
+    padding: 4px;
+    margin: 0;
+    
+}
+
+.nav12 ul li a:hover{
+    color: purple;
+} 
+.cde567{
+    background-color: aquamarine
+}
+
+.ABC123{
+    background-color: yellow
+}
